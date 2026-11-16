@@ -38,18 +38,23 @@
 <p><em>Home advantage is reduced in midweek matches. Lower attendance and less hostile atmospheres diminish the home edge.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li>Home win rate midweek vs weekend: <strong>44.13% vs 44.64%</strong> — a 0.5pp gap, p=0.52, d=-0.01 (not significant). Hypothesis rejected.</li>
+<li>Only surviving effects: total goals -2.7%, corners -2.7% (small).</li>
 </ul>
 <p><strong>Direction:</strong> Negative: midweek → reduced home advantage.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Rejected</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'Midweek Home Advantage Erosion'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The dedicated test module (<code>src/analysis/midweek_home_advantage.py</code>) ran against the football_data warehouse (n=26,365 matches: 5,092 midweek vs 18,857 weekend).</p>
+<p>Home win rate did not differ meaningfully: midweek 44.13% vs weekend 44.64% (mean shift -1.14%, p=0.52, Cohen's d=-0.01). Home points per match: 1.595 vs 1.595 (p=0.98). The original headline effect (d=0.334, p=0) was a generic home-vs-away baseline smoke-test, not this hypothesis.</p>
 <h2>Key Numbers</h2>
 <ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
+<li>Home win rate contrast: mean shift -1.14%, d=-0.010, p=0.517 → <strong>not significant</strong></li>
+<li>Home goals contrast: mean shift -2.95%, d=-0.019, p=0.023 → not significant after Holm correction</li>
+<li>Total goals contrast: mean shift -2.68%, d=-0.040, p=0.005 → significant after Holm</li>
+<li>Corners contrast: mean shift -2.65%, d=-0.082, p&lt;0.001 → significant after Holm</li>
 </ul>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Rejected. No meaningful midweek home-advantage reduction found; result markets should not be treated as mispriced on this signal.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -62,23 +67,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No midweek home-edge edge established</td>
 </tr>
 <tr>
 <td>Asian handicap</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Draw</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>Low</strong> — null result with small surviving goal/corner effects.</p>
         </article>
         <aside class="entry-sidebar">
           <div class="sidebar-card">

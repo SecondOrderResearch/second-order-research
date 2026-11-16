@@ -6,31 +6,32 @@
 
 ## Bottom Line Up Front
 
-- Home Vs Away Goals Baseline: 36.0% shift (significant after correction)
+- **Untested.** The hypothesis cannot be evaluated with current warehouse data — there is no transfer_data table recording January signing activity per team.
+- A dedicated test module cannot be implemented until transfer data is loaded.
 
 **Direction:** Positive: January signings → improved second-half results.  
-**Status:** Supported  
+**Status:** Untested — no data
 
 ## The Read
 
-NOTE: this is a generic home-vs-away goals baseline, not a test of 'January Transfer Window Impact'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.
+The warehouse's football_data table (n=26,365 matches) contains match results but no record of how many players each team signed in January. Testing the hypothesis requires classifying teams as high/low January activity and comparing second-half points — impossible without a transfer_data table.
 
 ## Key Numbers
 
-- **Home Vs Away Goals Baseline**: 36.0 shift, Cohen's d = 0.334, p = 0.0
+None available — no transfer data in the warehouse; sample size 0.
 
 ## Market Inefficiency
 
-The market does not fully price this effect, creating opportunities in the following markets:
+Cannot be assessed until the research question can be tested.
 
 ## Betting Actions
 
 | Market | Trigger | Action |
 |---|---|---|
-| Match result | Condition met | Bet accordingly |
-| Total goals | Condition met | Bet accordingly |
-| Clean sheets | Condition met | Bet accordingly |
+| Match result | Condition not met | No action |
+| Total goals | Condition not met | No action |
+| Clean sheets | Condition not met | No action |
 
 ## Confidence
 
-**Medium**
+**N/A** — untested due to missing source data. This research theme is dormant pending a transfer_data table in the warehouse.

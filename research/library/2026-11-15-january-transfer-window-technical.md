@@ -1,38 +1,33 @@
 # Research Library Entry
 
-**Published:** 2026-11-15
+**Published:** 2026-11-16
 
 **ID:** january-transfer-window  
 **Title:** January Transfer Window Impact  
-**Status:** Supported  
+**Status:** Untested (No data)  
 **Pre-registered:** Yes  
 **Hypothesis:** Teams making significant January signings (3+ players) show improved results in the second half of the season.  
 **Null hypothesis:** January transfer activity has no effect on second-half performance.  
 **Direction:** Positive: January signings → improved second-half results.  
 **Data source:** football-data.co.uk (football_data table)  
-**Sample:** 5000 matches (generic home-vs-away baseline; hypothesis-specific test not yet implemented)  
+**Sample:** Research-grade matches with transfer_data table required but not present in the warehouse (n≈0)  
 **Features:** january_signings_count, first_half_points, second_half_points  
-**Method:** Welch's t-test comparing high-activity vs low-activity teams on second-half outcomes.  
+**Method:** Welch's t-test comparing high-activity vs low-activity teams on second-half outcomes. Requires transfer_data (not in the current warehouse).  
 
-**Effect size:** Cohen's d = 0.334  
-**P-value:** 0.0000  
-**Sample size:** 10000  
-
-## Results
-
-| Contrast | n_treatment | n_control | mean_treatment | mean_control | mean_shift_pct | cohens_d | p_value | ci_95_low | ci_95_high | significant_holm |
-|---|---|---|---|---|---|---|---|---|---|---|
-| home_vs_away_goals_baseline | 5000 | 5000 | 1.53 | 1.13 | 36.0 | 0.334 | 0.0 | 0.294 | 0.373 | True |
+**Effect size:** Cohen's d = null  
+**P-value:** null  
+**Sample size:** 0
 
 ## Interpretation
 
-NOTE: this is a generic home-vs-away goals baseline, not a test of 'January Transfer Window Impact'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.
+The hypothesis requires a transfer_data table that records the number of significant signings per team per window. The warehouse currently lacks such a table, so the module cannot be implemented to identify which teams had high January activity and compare their second-half performance against low-activity teams.
 
 ## Conclusion
 
-Baseline contrast only — hypothesis-specific test not yet implemented. Treat this entry as a pipeline smoke-test, not research evidence.
+**UNTESTED.** The hypothesis cannot be evaluated due to missing data in the warehouse (no transfer_data table). The generic home-vs-away baseline remains in place for pipeline health but does not address the research question.
 
 ## Lessons
 
-- Implement a dedicated test module for hypothesis 'january-transfer-window' before publishing.
-- The generic baseline exists only to keep the pipeline exercised.
+- High-quality hypothesis testing depends on source data. Without transfer data, this theme is dormant.
+- Future warehouse builds should populate a transfer_data table (team, window_year, signings_count, etc.) to enable January transfer window analysis.
+- Preserve the pipeline smoke-test, but when data is available, replace with hypothesis-specific results.

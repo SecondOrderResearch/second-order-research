@@ -38,18 +38,17 @@
 <p><em>Teams making significant January signings (3+ players) show improved results in the second half of the season.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li><strong>Untested.</strong> The hypothesis cannot be evaluated with current warehouse data — there is no transfer_data table recording January signing activity per team.</li>
+<li>A dedicated test module cannot be implemented until transfer data is loaded.</li>
 </ul>
 <p><strong>Direction:</strong> Positive: January signings → improved second-half results.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Untested — no data</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'January Transfer Window Impact'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The warehouse's football_data table (n=26,365 matches) contains match results but no record of how many players each team signed in January. Testing the hypothesis requires classifying teams as high/low January activity and comparing second-half points — impossible without a transfer_data table.</p>
 <h2>Key Numbers</h2>
-<ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
-</ul>
+<p>None available — no transfer data in the warehouse; sample size 0.</p>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Cannot be assessed until the research question can be tested.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -62,23 +61,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Total goals</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Clean sheets</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>N/A</strong> — untested due to missing source data. This research theme is dormant pending a transfer_data table in the warehouse.</p>
         </article>
         <aside class="entry-sidebar">
           <div class="sidebar-card">

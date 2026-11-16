@@ -38,18 +38,54 @@
 <p><em>Favoured sides playing away after a big win (3+ goal margin) in their previous match are more likely to underperform in midweek due to squad rotation and complacency.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li>Favoured away sides after a big previous win: <strong>1.62 points/match</strong> vs favoured away sides without one: <strong>1.37</strong> (+18.6%) — the raw comparison runs the <em>opposite</em> way to the hypothesis.</li>
+<li>The midweek-specific test (treatment midweek vs same cohort weekend): 1.62 vs 1.61, p=0.93 — <strong>no evidence of any midweek effect</strong>.</li>
+<li>Hypothesis rejected.</li>
 </ul>
 <p><strong>Direction:</strong> Negative: big win + midweek away → underperformance.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Rejected</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'Favoured Sides Away Fatigue Interaction'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The dedicated test module (<code>src/analysis/favoured_sides_away_fatigue.py</code>) ran against the football_data warehouse (n=26,365 parsed fixtures). Building a team-match panel so previous-match margins span home and away fixtures, we identified 305 favoured-away midweek fixtures following a 3+ goal win and contrasted them against 2,770 favoured-away midweek fixtures without such a prior win.</p>
+<p>The treatment group did not underperform — it took more points (1.62 vs 1.37, d=0.197, p=0.001). But the decisive contrast is C4: midweek vs weekend for the identical treatment cohort (1.62 vs 1.61, p=0.93, d=0.006). That is a clear null: there is no midweek-specific underperformance at all. The C1 gap likely reflects team-strength selection (teams winning by 3+ are strong teams carrying form), not a fatigue effect.</p>
 <h2>Key Numbers</h2>
-<ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Contrast</th>
+<th>n_treatment</th>
+<th>n_control</th>
+<th>mean_treatment</th>
+<th>mean_control</th>
+<th>cohens_d</th>
+<th>p_value</th>
+<th>significant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fav away midweek after big win vs fav away midweek without</td>
+<td>305</td>
+<td>2,770</td>
+<td>1.6197</td>
+<td>1.3653</td>
+<td>0.1972</td>
+<td>0.0012</td>
+<td>Yes (but wrong direction)</td>
+</tr>
+<tr>
+<td>Same cohort midweek vs weekend</td>
+<td>305</td>
+<td>1,299</td>
+<td>1.6197</td>
+<td>1.6120</td>
+<td>0.0059</td>
+<td>0.9257</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Rejected. No evidence of a midweek-after-big-win fatigue effect; result and handicap markets should not be treated as mispriced on this signal.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -62,23 +98,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Asian handicap</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Total goals</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>Medium</strong> — null finding with adequate cell sizes (n=305 treatment); the hypothesis-specific module ran against the full warehouse.</p>
         </article>
         <aside class="entry-sidebar">
           <div class="sidebar-card">

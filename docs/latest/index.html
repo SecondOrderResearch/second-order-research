@@ -39,18 +39,17 @@
 <p><em>Teams making significant January signings (3+ players) show improved results in the second half of the season.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li><strong>Untested.</strong> The hypothesis cannot be evaluated with current warehouse data — there is no transfer_data table recording January signing activity per team.</li>
+<li>A dedicated test module cannot be implemented until transfer data is loaded.</li>
 </ul>
 <p><strong>Direction:</strong> Positive: January signings → improved second-half results.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Untested — no data</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'January Transfer Window Impact'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The warehouse's football_data table (n=26,365 matches) contains match results but no record of how many players each team signed in January. Testing the hypothesis requires classifying teams as high/low January activity and comparing second-half points — impossible without a transfer_data table.</p>
 <h2>Key Numbers</h2>
-<ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
-</ul>
+<p>None available — no transfer data in the warehouse; sample size 0.</p>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Cannot be assessed until the research question can be tested.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -63,23 +62,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Total goals</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Clean sheets</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>N/A</strong> — untested due to missing source data. This research theme is dormant pending a transfer_data table in the warehouse.</p>
         </article>
       
         <article class="latest-entry">
@@ -89,18 +88,17 @@
 <p><em>Teams appointing a new manager show improved results in the first 5 games compared to the 5 games before the appointment.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li><strong>Untested.</strong> The hypothesis cannot be evaluated with current warehouse data — there is no manager_appointments table linking matches to managerial turnover events.</li>
+<li>A dedicated test module cannot be implemented until manager appointment data is loaded.</li>
 </ul>
 <p><strong>Direction:</strong> Positive: new manager → improved results in first 5 games.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Untested — no data</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'New Manager Bounce'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The warehouse's football_data table (n=26,365 matches) contains match results but no record of which matches preceded or followed a manager change. Testing the hypothesis requires pairing each appointment with the 5 matches before and 5 matches after it — impossible without a manager_appointments table.</p>
 <h2>Key Numbers</h2>
-<ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
-</ul>
+<p>None available — no manager appointment data in the warehouse; sample size 0.</p>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Cannot be assessed until the research question can be tested.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -113,23 +111,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Total goals</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Asian handicap</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>N/A</strong> — untested due to missing source data. This research theme is dormant pending a manager_appointments table in the warehouse.</p>
         </article>
       
         <article class="latest-entry">
@@ -139,18 +137,54 @@
 <p><em>Favoured sides playing away after a big win (3+ goal margin) in their previous match are more likely to underperform in midweek due to squad rotation and complacency.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li>Favoured away sides after a big previous win: <strong>1.62 points/match</strong> vs favoured away sides without one: <strong>1.37</strong> (+18.6%) — the raw comparison runs the <em>opposite</em> way to the hypothesis.</li>
+<li>The midweek-specific test (treatment midweek vs same cohort weekend): 1.62 vs 1.61, p=0.93 — <strong>no evidence of any midweek effect</strong>.</li>
+<li>Hypothesis rejected.</li>
 </ul>
 <p><strong>Direction:</strong> Negative: big win + midweek away → underperformance.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Rejected</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'Favoured Sides Away Fatigue Interaction'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The dedicated test module (<code>src/analysis/favoured_sides_away_fatigue.py</code>) ran against the football_data warehouse (n=26,365 parsed fixtures). Building a team-match panel so previous-match margins span home and away fixtures, we identified 305 favoured-away midweek fixtures following a 3+ goal win and contrasted them against 2,770 favoured-away midweek fixtures without such a prior win.</p>
+<p>The treatment group did not underperform — it took more points (1.62 vs 1.37, d=0.197, p=0.001). But the decisive contrast is C4: midweek vs weekend for the identical treatment cohort (1.62 vs 1.61, p=0.93, d=0.006). That is a clear null: there is no midweek-specific underperformance at all. The C1 gap likely reflects team-strength selection (teams winning by 3+ are strong teams carrying form), not a fatigue effect.</p>
 <h2>Key Numbers</h2>
-<ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
-</ul>
+<table>
+<thead>
+<tr>
+<th>Contrast</th>
+<th>n_treatment</th>
+<th>n_control</th>
+<th>mean_treatment</th>
+<th>mean_control</th>
+<th>cohens_d</th>
+<th>p_value</th>
+<th>significant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fav away midweek after big win vs fav away midweek without</td>
+<td>305</td>
+<td>2,770</td>
+<td>1.6197</td>
+<td>1.3653</td>
+<td>0.1972</td>
+<td>0.0012</td>
+<td>Yes (but wrong direction)</td>
+</tr>
+<tr>
+<td>Same cohort midweek vs weekend</td>
+<td>305</td>
+<td>1,299</td>
+<td>1.6197</td>
+<td>1.6120</td>
+<td>0.0059</td>
+<td>0.9257</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Rejected. No evidence of a midweek-after-big-win fatigue effect; result and handicap markets should not be treated as mispriced on this signal.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -163,23 +197,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Asian handicap</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Total goals</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>Medium</strong> — null finding with adequate cell sizes (n=305 treatment); the hypothesis-specific module ran against the full warehouse.</p>
         </article>
       
         <article class="latest-entry">
@@ -189,18 +223,23 @@
 <p><em>Home advantage is reduced in midweek matches. Lower attendance and less hostile atmospheres diminish the home edge.</em></p>
 <h2>Bottom Line Up Front</h2>
 <ul>
-<li>Home Vs Away Goals Baseline: 36.0% shift (significant after correction)</li>
+<li>Home win rate midweek vs weekend: <strong>44.13% vs 44.64%</strong> — a 0.5pp gap, p=0.52, d=-0.01 (not significant). Hypothesis rejected.</li>
+<li>Only surviving effects: total goals -2.7%, corners -2.7% (small).</li>
 </ul>
 <p><strong>Direction:</strong> Negative: midweek → reduced home advantage.<br>
-<strong>Status:</strong> Supported  </p>
+<strong>Status:</strong> Rejected</p>
 <h2>The Read</h2>
-<p>NOTE: this is a generic home-vs-away goals baseline, not a test of 'Midweek Home Advantage Erosion'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.</p>
+<p>The dedicated test module (<code>src/analysis/midweek_home_advantage.py</code>) ran against the football_data warehouse (n=26,365 matches: 5,092 midweek vs 18,857 weekend).</p>
+<p>Home win rate did not differ meaningfully: midweek 44.13% vs weekend 44.64% (mean shift -1.14%, p=0.52, Cohen's d=-0.01). Home points per match: 1.595 vs 1.595 (p=0.98). The original headline effect (d=0.334, p=0) was a generic home-vs-away baseline smoke-test, not this hypothesis.</p>
 <h2>Key Numbers</h2>
 <ul>
-<li><strong>Home Vs Away Goals Baseline</strong>: 36.0 shift, Cohen's d = 0.334, p = 0.0</li>
+<li>Home win rate contrast: mean shift -1.14%, d=-0.010, p=0.517 → <strong>not significant</strong></li>
+<li>Home goals contrast: mean shift -2.95%, d=-0.019, p=0.023 → not significant after Holm correction</li>
+<li>Total goals contrast: mean shift -2.68%, d=-0.040, p=0.005 → significant after Holm</li>
+<li>Corners contrast: mean shift -2.65%, d=-0.082, p&lt;0.001 → significant after Holm</li>
 </ul>
 <h2>Market Inefficiency</h2>
-<p>The market does not fully price this effect, creating opportunities in the following markets:</p>
+<p>Rejected. No meaningful midweek home-advantage reduction found; result markets should not be treated as mispriced on this signal.</p>
 <h2>Betting Actions</h2>
 <table>
 <thead>
@@ -213,23 +252,23 @@
 <tbody>
 <tr>
 <td>Match result</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No midweek home-edge edge established</td>
 </tr>
 <tr>
 <td>Asian handicap</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 <tr>
 <td>Draw</td>
-<td>Condition met</td>
-<td>Bet accordingly</td>
+<td>Condition not met</td>
+<td>No action</td>
 </tr>
 </tbody>
 </table>
 <h2>Confidence</h2>
-<p><strong>Medium</strong></p>
+<p><strong>Low</strong> — null result with small surviving goal/corner effects.</p>
         </article>
       
         <article class="latest-entry">

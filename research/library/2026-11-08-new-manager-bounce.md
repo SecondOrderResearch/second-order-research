@@ -6,31 +6,32 @@
 
 ## Bottom Line Up Front
 
-- Home Vs Away Goals Baseline: 36.0% shift (significant after correction)
+- **Untested.** The hypothesis cannot be evaluated with current warehouse data — there is no manager_appointments table linking matches to managerial turnover events.
+- A dedicated test module cannot be implemented until manager appointment data is loaded.
 
 **Direction:** Positive: new manager → improved results in first 5 games.  
-**Status:** Supported  
+**Status:** Untested — no data
 
 ## The Read
 
-NOTE: this is a generic home-vs-away goals baseline, not a test of 'New Manager Bounce'. A hypothesis-specific test module is required before this result is meaningful. Baseline: home teams average 1.53 goals vs 1.13 away.
+The warehouse's football_data table (n=26,365 matches) contains match results but no record of which matches preceded or followed a manager change. Testing the hypothesis requires pairing each appointment with the 5 matches before and 5 matches after it — impossible without a manager_appointments table.
 
 ## Key Numbers
 
-- **Home Vs Away Goals Baseline**: 36.0 shift, Cohen's d = 0.334, p = 0.0
+None available — no manager appointment data in the warehouse; sample size 0.
 
 ## Market Inefficiency
 
-The market does not fully price this effect, creating opportunities in the following markets:
+Cannot be assessed until the research question can be tested.
 
 ## Betting Actions
 
 | Market | Trigger | Action |
 |---|---|---|
-| Match result | Condition met | Bet accordingly |
-| Total goals | Condition met | Bet accordingly |
-| Asian handicap | Condition met | Bet accordingly |
+| Match result | Condition not met | No action |
+| Total goals | Condition not met | No action |
+| Asian handicap | Condition not met | No action |
 
 ## Confidence
 
-**Medium**
+**N/A** — untested due to missing source data. This research theme is dormant pending a manager_appointments table in the warehouse.
