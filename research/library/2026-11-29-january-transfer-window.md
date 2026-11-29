@@ -6,10 +6,10 @@
 
 ## Bottom Line Up Front
 
-- Home Vs Away Goals Baseline: 36.0% shift (significant after correction)
+- No betting edge identified — do not trade this angle
 
 **Direction:** Positive: January signings → improved second-half results.  
-**Status:** Supported  
+**Status:** Rejected  
 
 ## The Read
 
@@ -21,16 +21,14 @@ NOTE: this is a generic home-vs-away goals baseline, not a test of 'January Tran
 
 ## Market Inefficiency
 
-The market does not fully price this effect, creating opportunities in the following markets:
+None — this entry used a generic home-vs-away baseline contrast, not a test of the January Transfer Window hypothesis.
 
 ## Betting Actions
 
 | Market | Trigger | Action |
 |---|---|---|
-| Match result | Condition met | Bet accordingly |
-| Total goals | Condition met | Bet accordingly |
-| Clean sheets | Condition met | Bet accordingly |
+| — | — | No actions |
 
 ## Confidence
 
-**Medium**
+**Low** — smoke-test baseline only; hypothesis-specific test not implemented.

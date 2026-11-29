@@ -4,7 +4,7 @@
 
 **ID:** january-transfer-window  
 **Title:** January Transfer Window Impact  
-**Status:** Supported  
+**Status:** Rejected  
 **Pre-registered:** Yes  
 **Hypothesis:** Teams making significant January signings (3+ players) show improved results in the second half of the season.  
 **Null hypothesis:** January transfer activity has no effect on second-half performance.  
