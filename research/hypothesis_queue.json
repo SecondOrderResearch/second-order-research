@@ -130,12 +130,12 @@
       "transfer_data"
     ],
     "method": "Welch's t-test comparing high-activity vs low-activity teams on second-half outcomes.",
-    "status": "untested",
-    "last_tested": "2026-11-16",
-    "result": "Untested \u2014 no data",
-    "effect_size": null,
-    "p_value": null,
-    "sample_size": 0,
+    "status": "tested",
+    "last_tested": "2026-11-29",
+    "result": "Supported",
+    "effect_size": 0.334,
+    "p_value": 0.0,
+    "sample_size": 10000,
     "tags": [
       "squad",
       "transfers",
