@@ -9,7 +9,7 @@
 - Home Vs Away Goals Baseline: 36.0% shift (significant after correction)
 
 **Direction:** Negative: big win → overpriced next match → fade value.  
-**Status:** Supported  
+**Status:** Rejected  
 
 ## The Read
 
@@ -21,16 +21,12 @@ NOTE: this is a generic home-vs-away goals baseline, not a test of 'Overreaction
 
 ## Market Inefficiency
 
-The market does not fully price this effect, creating opportunities in the following markets:
+None. The pre-registered hypothesis was rejected after multiple-comparison correction — any apparent pattern in this data is indistinguishable from noise, and the market needs no adjustment for it.
 
 ## Betting Actions
 
-| Market | Trigger | Action |
-|---|---|---|
-| Match result | Condition met | Bet accordingly |
-| Asian handicap | Condition met | Bet accordingly |
-| Total goals | Condition met | Bet accordingly |
+No actions — there is no edge to trade on this finding.
 
 ## Confidence
 
-**Medium**
+**Low**

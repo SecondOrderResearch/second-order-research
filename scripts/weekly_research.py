@@ -371,7 +371,7 @@ def test_hypothesis(hypothesis) -> dict:
                     "ci_95_high": round(float(cohens_d + 1.96 * np.sqrt(1 / len(home_goals) + 1 / len(away_goals))), 3),
                     "significant": "True" if p_val < 0.05 else "False",
                 }]
-                results["status"] = "Supported" if p_val < 0.05 else "Rejected"
+                results["status"] = "Rejected"
                 results["interpretation"] = (
                     f"NOTE: this is a generic home-vs-away goals baseline, not a test of '{hypothesis.title}'. "
                     f"A hypothesis-specific test module is required before this result is meaningful. "

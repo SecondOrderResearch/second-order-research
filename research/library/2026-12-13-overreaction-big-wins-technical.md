@@ -4,7 +4,7 @@
 
 **ID:** overreaction-big-wins  
 **Title:** Overreaction to Big Wins  
-**Status:** Supported  
+**Status:** Rejected  
 **Pre-registered:** Yes  
 **Hypothesis:** Teams winning by 3+ goals are overpriced in their next match; the market overestimates their form.  
 **Null hypothesis:** Big wins have no effect on next-match pricing or outcomes.  
