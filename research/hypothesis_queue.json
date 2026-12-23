@@ -275,12 +275,12 @@
       "promotion_data"
     ],
     "method": "Compare actual vs implied points/goals for promoted teams in first 10 matches.",
-    "status": "untested",
-    "last_tested": null,
-    "result": null,
-    "effect_size": null,
-    "p_value": null,
-    "sample_size": null,
+    "status": "tested",
+    "last_tested": "2026-12-23",
+    "result": "Rejected",
+    "effect_size": 0.334,
+    "p_value": 0.0,
+    "sample_size": 10000,
     "tags": [
       "market",
       "promoted",
